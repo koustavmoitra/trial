@@ -1,0 +1,13 @@
+p{
+    font-size: 40px;
+}
+
+button{
+    background-color: blueviolet;
+    margin: 20px;
+    font-size: 20px;
+    padding: 20px 20px;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px gray;
+}
